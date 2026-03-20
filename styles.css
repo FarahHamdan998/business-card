@@ -1,0 +1,27 @@
+.image{
+   width: 150px;
+  object-fit: contain;
+}
+
+body{
+   margin:20px;
+   font-family: Georgia, 'Times New Roman', Times, serif
+}
+
+.card{
+   padding: 20px;
+   display: flex;
+   justify-content: space-around;
+   width: 400px;
+   margin: 0px auto;
+   text-align: center;
+   color:#0096c7;
+   background-color: #003049;
+   border-bottom: 7px solid ;
+   border:7px inset #ffcad4;
+
+
+
+}
+
+    
